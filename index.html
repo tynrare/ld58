@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="mobile-web-app-capable" content="yes">
+		<meta name="full-screen" content="yes"/>
+		<meta content="width=device-width, viewport-fit=cover, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+		<meta name="screen-orientation" content="landscape"/>
+		<meta name="x5-fullscreen" content="true"/>
+		<meta name="360-fullscreen" content="true"/>
+
+		<title>ld58</title>
+		<style>
+			@font-face {
+  				font-family: RobotoMono;
+  				src: url("../assets/fonts/RobotoMono-VariableFont_wght.ttf") format("truetype");
+			}
+			body, html { 
+				margin: 0; 
+				display: flex;
+				width: 100%;
+				height: 100%;
+				font-family: "Roboto", "Source Code Pro", "Courier New",
+    				"Droid Sans Mono", monospace;
+			}
+
+			body #approot, body #appview {
+				display: none;
+			}
+
+			body.active #approot, body.active #appview {
+				display: flex;
+			}
+
+			body.active #decorld0 {
+				display: none;
+			}
+		</style>
+		<script>
+			document.addEventListener("DOMContentLoaded", (event) => {
+			  document.body.classList.add("active");
+			  window.appmain();
+			});
+		</script>
+		<link rel="stylesheet" href="index.less">
+	</head>
+	<body>
+		<decor id="decorld0"><header>html gearup</header></decor>
+		<pug src="src/index.pug"/>
+		<script type="module" src="index.js"></script>
+	</body>
+</html>
